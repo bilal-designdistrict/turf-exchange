@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Brick Pattern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Add a Brick Pattern</h1>
+  <form id="patternForm">
+    <label>Pattern Name:</label>
+    <input type="text" id="patternName" required>
+
+    <label>Upload 5–15 PNGs:</label>
+    <input type="file" id="brickFiles" accept="image/png" multiple required>
+
+    <label>Upload Background (optional):</label>
+    <input type="file" id="bgFile" accept="image/*">
+
+    <button type="submit">Save Pattern</button>
+  </form>
+
+  <p><a href="preview.html">Go to Preview Page →</a></p>
+
+  <script src="upload.js"></script>
+</body>
+</html>
